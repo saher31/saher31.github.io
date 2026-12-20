@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saher Elshewikh portfolio</title>
+<meta name="claude:search" content="A minimal personal portfolio website for an AI engineer, in white with a dark mode switch. It lists projects in RAG, AI agents, LLM fine-tuning and medical imaging with key results, plus experience, skills, education and contact links. Clean typography, thin dividers and one blue accent.">
+<script>
+try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="wrap">
+  <nav aria-label="Main">
+    <b>Saher Elshewikh</b>
+    <div class="r">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <button id="mode" type="button" aria-label="Switch to dark mode"></button>
+    </div>
+  </nav>
+  <div class="hero">
+    <img class="me" src="photo.jpg" alt="Saher Elshewikh" width="600" height="600">
+    <div>
+    <h1>I build LLM applications that answer from real data.</h1>
+    <p>AI Engineer focused on RAG systems, AI agents and evaluation. Teaching Assistant at New Mansoura University.</p>
+    <div class="hl">
+      <a class="u go" href="#projects">Projects</a>
+      <a class="u" href="https://github.com/saher31">GitHub</a>
+      <a class="u" href="https://www.linkedin.com/in/saher-elshewikh">LinkedIn</a>
+      <a class="u" href="Saher_Elshewikh_Resume.pdf">Resume</a>
+    </div>
+    </div>
+  </div>
+</header>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div id="plist"></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div id="jlist"></div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills &amp; education</h2>
+    <div class="rows" id="slist"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Let's talk</h2>
+    <p>Open to AI Engineer roles. Based in Mansoura, Egypt, and open to relocating to Cairo.</p>
+    <div class="hl">
+      <a class="u go" href="mailto:saherelshewikh@gmail.com">saherelshewikh@gmail.com</a>
+      <a class="u" href="https://www.linkedin.com/in/saher-elshewikh">LinkedIn</a>
+      <a class="u" href="https://github.com/saher31">GitHub</a>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">© 2026 Saher Elshewikh</div></footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

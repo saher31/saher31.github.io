@@ -1,0 +1,59 @@
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0f13);--ink:light-dark(#111318,#eceef2);--soft:light-dark(#5b6577,#9aa3b2);--line:light-dark(#e5e8ee,#242830);--accent:light-dark(#2563eb,#6ea8ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;transition:background .2s,color .2s}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;line-height:1.08;margin:0}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:980px;margin:0 auto;padding-inline:max(5vw,16px)}
+section{padding-block:clamp(48px,7vw,96px);border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,3vw,34px);margin-bottom:32px}
+.u{text-decoration:none;border-bottom:1.5px solid var(--line);padding-bottom:1px}
+.u:hover{border-color:var(--accent);color:var(--accent)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-block:22px}
+nav b{font-weight:500}
+nav .r{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px}
+nav .r a{text-decoration:none;color:var(--soft);padding:8px 0}
+nav .r a:hover{color:var(--ink)}
+#mode{height:44px;display:inline-flex;align-items:center;gap:8px;padding:0 16px;border:1px solid var(--line);border-radius:22px;background:none;color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+#mode:hover{border-color:var(--accent)}
+#mode svg{width:18px;height:18px}
+.hero{padding-block:clamp(48px,10vw,128px) clamp(48px,7vw,96px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 56px;align-items:center}
+.me{grid-column:2;grid-row:1;width:clamp(160px,22vw,240px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+.hero > div{grid-column:1;grid-row:1}
+@media(max-width:720px){.hero{grid-template-columns:minmax(0,1fr)}.me{grid-column:1;grid-row:1;width:128px}.hero > div{grid-row:2}}
+.hero h1{font-size:clamp(38px,6.4vw,68px);max-width:13em;letter-spacing:-0.02em}
+.hero p{color:var(--soft);font-size:clamp(17px,2vw,19px);margin:22px 0 28px;max-width:36em}
+.hl{display:flex;flex-wrap:wrap;gap:12px 26px;font-weight:500}
+.hl .go{color:var(--accent);border-color:var(--accent)}
+.p{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,190px);gap:20px 48px;padding-block:34px;border-top:1px solid var(--line)}
+.p:first-child{border-top:0;padding-top:0}
+.p h3{font-size:clamp(22px,2.6vw,26px)}
+.tag{color:var(--soft);margin:6px 0 14px}
+.p ul{margin:0 0 14px;padding-left:20px}
+.p li{margin-bottom:6px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px}
+.meta span{color:var(--soft)}
+.meta a{font-weight:500}
+.nums{display:grid;gap:18px;align-content:start}
+.nums b{display:block;font-family:"Inter Tight",sans-serif;font-weight:600;font-size:30px;line-height:1.1}
+.nums small{color:var(--soft);font-size:14px}
+@media(max-width:720px){.p{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}}
+.job{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:6px 48px;padding-block:26px;border-top:1px solid var(--line)}
+.job:first-child{border-top:0;padding-top:0}
+.when{color:var(--soft)}
+.job h3{font-size:21px}
+.org{color:var(--soft);margin:4px 0 10px}
+.job ul{margin:0;padding-left:20px}
+.job li{margin-bottom:6px}
+@media(max-width:720px){.job{grid-template-columns:minmax(0,1fr)}}
+.rows > div{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:4px 48px;padding-block:16px;border-top:1px solid var(--line)}
+.rows > div:first-child{border-top:0;padding-top:0}
+.rows h3{font-size:17px;font-weight:500;font-family:Inter,sans-serif;line-height:1.65}
+.rows p{margin:0;color:var(--soft)}
+.rows p b{color:var(--ink);font-weight:500}
+@media(max-width:720px){.rows > div{grid-template-columns:minmax(0,1fr)}}
+#contact h2{margin-bottom:14px}
+#contact p{color:var(--soft);margin:0 0 26px;max-width:34em}
+footer{padding-block:28px;color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
